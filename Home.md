@@ -22,3 +22,7 @@ What I have learned with Unity:
 Issues I've encountered with Unity:
 
 * Took a very long time to get Unity set up because of the long download time
+
+
+Journal entry #2; 9/15/2022
+
