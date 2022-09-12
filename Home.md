@@ -1,6 +1,6 @@
 Name: Grant Abbott
 
-Journal entry #1; 9/8/2022
+### Journal entry #1; 9/8/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - The Metaverse):
 
@@ -24,5 +24,17 @@ Issues I've encountered with Unity:
 * Took a very long time to get Unity set up because of the long download time
 
 
-Journal entry #2; 9/15/2022
+### Journal entry #2; 9/15/2022
 
+What I have learned from watching recent development in game & simulation development (Topic - ):
+
+
+
+What I have learned with Unity:
+
+* The camera is used to show you what you will be able to see when you start the game
+* There are various tools like the view tool that moves your view around, the move tool that move objects around, the rotating tool that allow you to rotate objects, and the scale tool that lets you change the size of objects.
+
+Issues I've encountered with Unity:
+
+* None so far
