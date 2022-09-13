@@ -33,8 +33,9 @@ What I have learned from watching recent development in game & simulation develo
 What I have learned with Unity:
 
 * The camera is used to show you what you will be able to see when you start the game
-* There are various tools like the view tool that moves your view around, the move tool that move objects around, the rotating tool that allow you to rotate objects, and the scale tool that lets you change the size of objects.
+* There are various tools like the view tool that moves your view around, the move tool that move objects around, the rotating tool that allow you to rotate objects, and the scale tool that lets you change the size of objects
+* There is a search bar for searching assets from the project
 
 Issues I've encountered with Unity:
 
-* None so far
+* None so far 
