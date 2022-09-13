@@ -26,16 +26,33 @@ Issues I've encountered with Unity:
 
 ### Journal entry #2; 9/15/2022
 
-What I have learned from watching recent development in game & simulation development (Topic - ):
+What I have learned from watching recent development in game & simulation development (Topic - Google for Games Developer Summit 2022 Keynote https://www.youtube.com/watch?v=1oc75GQFKvg):
+
+* Google for Games is aware that a majority of video game players plan to continue playing the same amount of video games or more than before the pandemic. 
+* Due to the large increase of Android users, the Google Play ecosystem has been able to expand to billions of users in over 190 countries.
+* 
+
+What I have learned with Unity:
+
+* The camera is used to show you what you will be able to see when you start the game.
+* There are various tools like the view tool that moves your view around, the move tool that move objects around, the rotating tool that allow you to rotate objects, and the scale tool that lets you change the size of objects.
+* There is a search bar for searching assets from the project.
+
+Issues I've encountered with Unity:
+
+* I dragged one of the sections of the 2D game engine by mistake and it separated all of the sections into separate windows which I couldn't figure out how to put back together. When I closed the tabs and started up the program again (even after ending and reopening Unity Hub) It wouldn't go back to how it was originally.
+
+
+### Journal entry #3; 9/15/2022
+
+What I have learned from watching recent development in game & simulation development ():
 
 
 
 What I have learned with Unity:
 
-* The camera is used to show you what you will be able to see when you start the game
-* There are various tools like the view tool that moves your view around, the move tool that move objects around, the rotating tool that allow you to rotate objects, and the scale tool that lets you change the size of objects
-* There is a search bar for searching assets from the project
+
 
 Issues I've encountered with Unity:
 
-* I dragged one of the sections of the 2D game engine by mistake and it separated all of the sections into separate windows which I couldn't figure out how to put back together. When I closed the tabs and started up the program again (even after ending and reopening Unity Hub) It wouldn't go back to how it was originally
+
