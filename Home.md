@@ -38,4 +38,4 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 
-* None so far 
+* I dragged one of the sections of the 2D game engine by mistake and it separated all of the sections into separate windows which I couldn't figure out how to put back together. When I closed the tabs and started up the program again (even after ending and reopening Unity Hub) It wouldn't go back to how it was originally
