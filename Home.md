@@ -30,7 +30,9 @@ What I have learned from watching recent development in game & simulation develo
 
 * Google for Games is aware that a majority of video game players plan to continue playing the same amount of video games or more than before the pandemic. 
 * Due to the large increase of Android users, the Google Play ecosystem has been able to expand to billions of users in over 190 countries.
-* 
+* Google for Games is investing $1,000,000 in both cash and ad credits so they can invest in scholarships, grants, and sponsorship support across organizations focused on enforcing positive change in the games industry such as representation, mental health, and accessiblilty.
+* They have created a rewards program for developers that helps with increasing their revenue and connecting their game with new and highly engaged audiences through the program's promotional channels.
+* The Google Play Partner Program provides services and features to help Google for Games' largest developers.
 
 What I have learned with Unity:
 
