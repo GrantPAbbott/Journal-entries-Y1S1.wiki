@@ -55,8 +55,13 @@ What I have learned from watching recent development in game & simulation develo
 
 What I have learned with Unity:
 
-*
+* You can change the layout of the sections of the Unity project into 2 by 3, 4 split, having a tall version of the Scene section using up the left half of the window, or having a wide version of the Scene section taking up a majority of the screen with the Hierarchy and Project sections being under it.
+* You can bring objects and many other things into the scene section by clicking the plus sign and choosing from the dropdown selection.
+* The first 6 letters of the keyboard are hot keys for the selection tools; Q = View tool, W = Move tool, E = Rotate tool, R = Scale tool, 
+T = Rect tool, and Y = Transform tool.
+* By holding down right-click the scroller on the mouse (or holding down on the touchpad with two fingers) you can use the view tool until you let go.
+* By clicking the 2D button on the Scene section, you can change the view from 2D view to 3D view.
 
 Issues I've encountered with Unity:
 
-*
+* I haven't figured out how to delete objects yet.
