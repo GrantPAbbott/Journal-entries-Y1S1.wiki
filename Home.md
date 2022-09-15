@@ -51,7 +51,11 @@ What I have learned from watching recent development in game & simulation develo
 
 * Among game developers, 48% of announced next-generation console titles are powered by Unreal Engine.
 * All kinds of designers such as automotive designers, fashion designers, architects, and film and tv producers are using Unreal for their creations; not just video game developers.
-* 
+* The point of the demo for "Matrix Awakens" made by Unreal was to show that high-end visuals at a massive scale were possible in a living, breathing, and believable open world; and to prove that a player could be immersed in an exciting cinematic scene that would normally only be possible in a blockbuster film.
+* Unreal Engine 5 is about finding whole new approaches to transform the way content is made and experienced, not just about making existing ways of doing things faster.
+* Nanite micropolygon geometry allows millions of triangles to be on the screen at any moment, and Lumen's real-time global illumination enables highly realistic lighting. These softwares combined create real-time content at a level that would be considered magic just a few years ago.
+* The Unreal Editor UI has been redesigned to make it easier to use with a streamlined, modern look.
+* Unreal Engine 5 comes with a new starter game called Lyra, which is a complete end-to-end networked multiplayer game project. It's built from modular components, utilizes Epic Online Services for matchmaking, and is designed to run on PC, console, and mobile. You can edit and mess around with this game to make it your own.
 
 What I have learned with Unity:
 
