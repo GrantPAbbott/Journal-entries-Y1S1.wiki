@@ -47,14 +47,16 @@ Issues I've encountered with Unity:
 
 ### Journal entry #3; 9/15/2022
 
-What I have learned from watching recent development in game & simulation development ():
+What I have learned from watching recent development in game & simulation development (Unreal Engine 5 Release | The State of Unreal 2022 https://www.youtube.com/watch?v=7ZLibi6s_ew):
 
-
+* Among game developers, 48% of announced next-generation console titles are powered by Unreal Engine.
+* All kinds of designers such as automotive designers, fashion designers, architects, and film and tv producers are using Unreal for their creations; not just video game developers.
+* 
 
 What I have learned with Unity:
 
-
+*
 
 Issues I've encountered with Unity:
 
-
+*
