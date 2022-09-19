@@ -69,3 +69,14 @@ T = Rect tool, and Y = Transform tool.
 Issues I've encountered with Unity:
 
 * I haven't figured out how to delete objects yet.
+
+### Journal entry #4; 9/22/2022
+
+What I have learned from watching recent development in game & simulation development ():
+
+
+What I have learned with Unity:
+
+
+Issues I've encountered with Unity:
+
