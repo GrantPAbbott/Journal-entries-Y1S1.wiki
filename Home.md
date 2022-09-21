@@ -76,7 +76,9 @@ What I have learned from watching recent development in game & simulation develo
 
 
 What I have learned with Unity:
-
+* You can download some texture packs from the Unity Asset Store for free and bring objects, backgrounds, and more from them into a Unity program.
+* You can add extra sorting layers so that you can have certain objects isolated on their own layer; this makes it easier to restrict objects to the background, foreground, or somewhere in the middle.
+* 
 
 Issues I've encountered with Unity:
 
