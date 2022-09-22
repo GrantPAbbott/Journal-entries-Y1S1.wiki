@@ -47,7 +47,7 @@ Issues I've encountered with Unity:
 
 ### Journal entry #3; 9/15/2022
 
-What I have learned from watching recent development in game & simulation development (Unreal Engine 5 Release | The State of Unreal 2022 https://www.youtube.com/watch?v=7ZLibi6s_ew):
+What I have learned from watching recent development in game & simulation development (Topic - Unreal Engine 5 Release | The State of Unreal 2022 https://www.youtube.com/watch?v=7ZLibi6s_ew):
 
 * Among game developers, 48% of announced next-generation console titles are powered by Unreal Engine.
 * All kinds of designers such as automotive designers, fashion designers, architects, and film and tv producers are using Unreal for their creations; not just video game developers.
@@ -72,8 +72,12 @@ Issues I've encountered with Unity:
 
 ### Journal entry #4; 9/22/2022
 
-What I have learned from watching recent development in game & simulation development ():
-
+What I have learned from watching recent development in game & simulation development (Topic - GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang https://www.youtube.com/watch?v=PWcNlRI00jo):
+* RacerX is a fully interactive simulation built with NVIDIA Omniverse, a platform for making graphics made by the company of NVIDIA. All of the lighting, reflections, and refractions are ray traced instead of pre-rendered and inserted. Parts of each mechanism are individually modeled and their properties affect the way the overall object works. Things in the environment aren't static props but they are instead have rigid body, cloth and fluid simulations. Smoke, fire, and dust are also realistically simulated.
+* RacerX proves that games in the future can and will be simulations that won't use pre-made worlds.
+* NVIDIA has created their 3rd generation RTX card called Ada Lovelace that contains 90 Teraflops; over 2x the previous generation. It also includes a new technology called Shader Execution Reordering, which reschedules work without interrupting anything, giving a 2-3x speed-up for ray tracing. Along with other revolutionary features, Ada is making way for future games to be fully simulated worlds, similar to RacerX.
+* The NVIDIA Ada Lovelace GPU, the GeForce RTX 4090 beats the world's reigning GPU champion, 3090Ti; 4090 is 2x faster on Microsoft Flight Simulator, 3x faster on Portal RTX, and 4x faster on RacerX.
+* Omniverse is a platform for building and operating metaverse applications, and is useful wherever digital and physical worlds meet. It is a real-time, large-scale 3D database, a shared 3D world, and a computing platform. Applications that you write on Omniverse are like portals into the Omniverse virtual world.
 
 What I have learned with Unity:
 * You can download some texture packs from the Unity Asset Store for free and bring objects, backgrounds, and more from them into a Unity program.
