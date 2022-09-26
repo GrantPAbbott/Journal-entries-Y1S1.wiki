@@ -1,6 +1,6 @@
 Name: Grant Abbott
 
-### Journal entry #1; 9/8/2022
+### Journal entry #1; 8/Sep/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - The Metaverse):
 
@@ -24,7 +24,7 @@ Issues I've encountered with Unity:
 * Took a very long time to get Unity set up because of the long download time
 
 
-### Journal entry #2; 9/15/2022
+### Journal entry #2; 15/Sep/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - Google for Games Developer Summit 2022 Keynote https://www.youtube.com/watch?v=1oc75GQFKvg):
 
@@ -45,7 +45,7 @@ Issues I've encountered with Unity:
 * I dragged one of the sections of the 2D game engine by mistake and it separated all of the sections into separate windows which I couldn't figure out how to put back together. When I closed the tabs and started up the program again (even after ending and reopening Unity Hub) It wouldn't go back to how it was originally.
 
 
-### Journal entry #3; 9/15/2022
+### Journal entry #3; 15/Sep/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - Unreal Engine 5 Release | The State of Unreal 2022 https://www.youtube.com/watch?v=7ZLibi6s_ew):
 
@@ -70,7 +70,7 @@ Issues I've encountered with Unity:
 
 * I haven't figured out how to delete objects yet.
 
-### Journal entry #4; 9/22/2022
+### Journal entry #4; 22/Sep/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang https://www.youtube.com/watch?v=PWcNlRI00jo):
 * RacerX is a fully interactive simulation built with NVIDIA Omniverse, a platform for making graphics made by the company of NVIDIA. All of the lighting, reflections, and refractions are ray traced instead of pre-rendered and inserted. Parts of each mechanism are individually modeled and their properties affect the way the overall object works. Things in the environment aren't static props but they are instead have rigid body, cloth and fluid simulations. Smoke, fire, and dust are also realistically simulated.
@@ -88,3 +88,7 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * Sometimes random things can cause the loading rainbow beachball to appear for a frustrating amount of time such as dragging assets or double clicking on something.
+
+### Journal entry #4; 29/Sep/2022
+
+What I have learned from watching recent development in game & simulation development (Topic - ):
