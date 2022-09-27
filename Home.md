@@ -91,4 +91,14 @@ Issues I've encountered with Unity:
 
 ### Journal entry #4; 29/Sep/2022
 
-What I have learned from watching recent development in game & simulation development (Topic - ):
+What I have learned from watching recent development in game & simulation development (Topic - How Blockchain Gaming Can Invert the Traditional Power Structure In Game Development https://www.youtube.com/watch?v=RGVD8fMiExQ):
+
+* Cryptocurrency has changed from an industry based on over-speculation into an industry based on technological change, and the blockchain itself is a technology that can make a 10x change to the gaming industry.
+* When Youtube first debuted, one of people's biggest concerns was that anyone could steal a YouTube video by saving/downloading them. But later on they realized that when you download a Youtube video, you could change it the way you like and turn it into something new. Once it is uploaded to YouTube and it starts being shared, it can multiplicatively create value for the original creation or intellectual property. Therefore, derivative works (including ones of video games) have the power to create a lot more value for the underlying property instead of removing value from it.
+* 
+
+What I have learned with Unity:
+
+
+Issues I've encountered with Unity:
+
