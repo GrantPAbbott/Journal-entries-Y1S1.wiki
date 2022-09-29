@@ -95,7 +95,7 @@ What I have learned from watching recent development in game & simulation develo
 
 * Cryptocurrency has changed from an industry based on over-speculation into an industry based on technological change, and the blockchain itself is a technology that can make a 10x change to the gaming industry.
 * When Youtube first debuted, one of people's biggest concerns was that anyone could steal a YouTube video by saving/downloading them. But later on they realized that when you download a Youtube video, you could change it the way you like and turn it into something new. Once it is uploaded to YouTube and it starts being shared, it can multiplicatively create value for the original creation or intellectual property. Therefore, derivative works (including ones of video games) have the power to create a lot more value for the underlying property instead of removing value from it.
-* 
+* If video game companies like Nintendo let more developers use their characters for making games, we would get many more games with the same characters to play. Therefore, if people are allowed to continually play different games with the same exact characters, these companies would have more incentive to not have to make more games for the same characters and instead start from scratch more often.
 
 What I have learned with Unity:
 
