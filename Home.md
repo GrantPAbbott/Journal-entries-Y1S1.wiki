@@ -89,7 +89,7 @@ What I have learned with Unity:
 Issues I've encountered with Unity:
 * Sometimes random things can cause the loading rainbow beachball to appear for a frustrating amount of time such as dragging assets or double clicking on something.
 
-### Journal entry #4; 29/Sep/2022
+### Journal entry #5; 29/Sep/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - How Blockchain Gaming Can Invert the Traditional Power Structure In Game Development https://www.youtube.com/watch?v=RGVD8fMiExQ):
 
@@ -99,6 +99,11 @@ What I have learned from watching recent development in game & simulation develo
 
 What I have learned with Unity:
 
+* You can create a grid by right clicking on the main area on the Hierarchy tab and then selecting 2D Object>Tilemap>Rectangular. From there you can alter the position, scale, cell size, and cell gap of the grid.
+* You can bring up the Tile Palette tab by clicking Window>2D>Tile Palette. It lets you create palettes for tiles so you can paint grid cells using them.
+* I can create new folders so I can hold groups of tiles or other kinds of collections so I can sort things more easily
 
 Issues I've encountered with Unity:
-
+* There can still be long loading times for random things; this time is was mainly with using the Tile Palette tab.
+* When Unity asks me what place I want to save assets (like tiles) to and I choose a folder that's on my flash drive it doesn't seem to actually save the assets to it, judging by the fact that nothing new shows up in the destination.
+* I'm having trouble getting the tiles to fit the grid cells; they're either too big or too small.  
