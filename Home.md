@@ -107,3 +107,16 @@ Issues I've encountered with Unity:
 * There can still be long loading times for random things; this time is was mainly with using the Tile Palette tab.
 * When Unity asks me what place I want to save assets (like tiles) to and I choose a folder that's on my flash drive it doesn't seem to actually save the assets to it, judging by the fact that nothing new shows up in the destination.
 * I'm having trouble getting the tiles to fit the grid cells; they're either too big or too small.  
+
+### Journal entry #6; 6/Oct/2022
+
+What I have learned from watching recent development in game & simulation development (Topic - Intel Innovation 2022 Day 1 Keynote https://www.youtube.com/watch?v=V3wE1wMIBXs)
+* With advances and breakthroughs with various technologies, the company of Intel aspires to be able to put a trillion transistors on a single package by the end of the decade.
+* Network nodes typically take 2 years to make, but Intel claims they can make 5 nodes in 4 years.
+* The Intel data center GPU "Flex series" 
+
+What I have learned with Unity:
+* g
+
+Issues I've encountered with Unity:
+* g
