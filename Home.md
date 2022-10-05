@@ -113,10 +113,11 @@ Issues I've encountered with Unity:
 What I have learned from watching recent development in game & simulation development (Topic - Intel Innovation 2022 Day 1 Keynote https://www.youtube.com/watch?v=V3wE1wMIBXs)
 * With advances and breakthroughs with various technologies, the company of Intel aspires to be able to put a trillion transistors on a single package by the end of the decade.
 * Network nodes typically take 2 years to make, but Intel claims they can make 5 nodes in 4 years.
-* The Intel data center GPU "Flex series" 
+* The arc 770 GPU is Intel's new top end gaming desktop GPU; it delivers 65 percent better peak performance in ray tracing vs its competition.
 
 What I have learned with Unity:
-* g
+* I fixed the problem I had with my tiles not fitting on the grid cells by setting the pixels per unit of the tiles to half of the length and width (which are equal) to match the 2x2 grid.
+* 
 
 Issues I've encountered with Unity:
-* g
+* Frequent loading circles and occasional long loading times, as usual.
