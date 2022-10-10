@@ -122,14 +122,16 @@ Issues I've encountered with Unity:
 * Frequent loading circles and occasional long loading times, as usual.
 * I tried downloading a new texture pack from the Unity assets store but when I tried to import it into Unity it took so long to do so due to its large storage size that I quit the Unity application. However, since it didn't finish downloading it will always try to download it whenever I open up the Unity program; therefore I can't do anything with the program itself.
 
-### Journal entry #7; 13/Sep/2022
+### Journal entry #7; 13/Oct/2022
 
-What I have learned from watching recent development in game & simulation development (Topic - ):
+What I have learned from watching recent development in game & simulation development (Topic - AWS Game Tech GDC 2022 keynote https://www.youtube.com/watch?v=3dcYtYLqmEQ):
 
-
+* Adobe Web Services (or AWS) has brought out a new initiative called AWS for Games, and it will help build the next generations of game experiences with us. AWS for Games is a collection of services and solutions provided by AWS as well as AWS partners that are aligned around six key solution areas aimed at solving...  
 
 What I have learned with Unity:
 
-
+* 
 
 Issues I've encountered with Unity:
+
+*
