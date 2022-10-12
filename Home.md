@@ -125,13 +125,13 @@ Issues I've encountered with Unity:
 ### Journal entry #7; 13/Oct/2022
 
 What I have learned from watching recent development in game & simulation development (Topic - AWS Game Tech GDC 2022 keynote https://www.youtube.com/watch?v=3dcYtYLqmEQ):
-
-* Adobe Web Services (or AWS) has brought out a new initiative called AWS for Games, and it will help build the next generations of game experiences with us. AWS for Games is a collection of services and solutions provided by AWS as well as AWS partners that are aligned around six key solution areas aimed at solving...  
+* Adobe Web Services (or AWS) has brought out a new initiative called AWS for Games, and it will help build the next generations of game experiences with us. AWS for Games is a collection of services and solutions provided by AWS as well as AWS partners that are aligned around six key solution areas aimed at solving the game development problems of helping you build, run, and grow your games at scale. 
+* The 6 solution areas aligned with key phases of game development. They are Cloud game development, Game servers, Game security, Live operations, Game analytics, and AI and ML. Each solution area will be broken down into key use cases for specific needs that AWS can address, such as cyber attacks.
+* Amazon and AWS game services have been building a portfolio of tools and investing in them to help developers for the next several years. Some examples include Amazon GameLift, the Open 3D Engine, and the game streaming service Amazon Luna.
 
 What I have learned with Unity:
-
-* 
+* Using the Pixel Studio app (which was made with Unity), I can make my own sprites to import into Unity.
+* When I download Camerachine in Unity, it allows me to make the camera move, follow the player character, and do other advanced camera options.
 
 Issues I've encountered with Unity:
-
-*
+* Downloading the Camerachine took a very long time
