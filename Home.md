@@ -136,3 +136,4 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * I tried downloading the Unity application "Camerachine" to allow in-game camera movement but it took so long and eventually I quit the Unity program and Camerachine wasn't there when it finally reopened.
+* When I tried to make a C+ script for my character I couldn't edit the text because it said I needed permission to edit it, which I haven't haven't been able to do.
