@@ -131,7 +131,8 @@ What I have learned from watching recent development in game & simulation develo
 
 What I have learned with Unity:
 * Using the Pixel Studio app (which was made with Unity), I can make my own sprites to import into Unity.
-* When I download Camerachine in Unity, it allows me to make the camera move, follow the player character, and do other advanced camera options.
+* Using the Animation tab, I can hit play to see a sprite's animation, change the length of it, and copy sprites to change it, too.
+* I can add add collision to all of the tiles by selecting the tilemap, clicking "Add Component", and choosing "Tilemap Collider 2D".
 
 Issues I've encountered with Unity:
-* Downloading the Camerachine took a very long time
+* I tried downloading the Unity application "Camerachine" to allow in-game camera movement but it took so long and eventually I quit the Unity program and Camerachine wasn't there when it finally reopened.
