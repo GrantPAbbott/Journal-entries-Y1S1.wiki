@@ -101,7 +101,7 @@ What I have learned with Unity:
 
 * You can create a grid by right clicking on the main area on the Hierarchy tab and then selecting 2D Object>Tilemap>Rectangular. From there you can alter the position, scale, cell size, and cell gap of the grid.
 * You can bring up the Tile Palette tab by clicking Window>2D>Tile Palette. It lets you create palettes for tiles so you can paint grid cells using them.
-* I can create new folders so I can hold groups of tiles or other kinds of collections so I can sort things more easily
+* I can create new folders so I can hold groups of tiles or other kinds of collections so I can sort things more easily.
 
 Issues I've encountered with Unity:
 * There can still be long loading times for random things; this time is was mainly with using the Tile Palette tab.
@@ -137,3 +137,17 @@ What I have learned with Unity:
 Issues I've encountered with Unity:
 * I tried downloading the Unity application "Camerachine" to allow in-game camera movement but it took so long and eventually I quit the Unity program and Camerachine wasn't there when it finally reopened.
 * When I tried to make a C+ script for my character I couldn't edit the text because it said I needed permission to edit it, which I haven't haven't been able to do.
+
+### Journal entry #9; 27/Oct/2022
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022):
+* "Quest 2" is the first virtual reality device to go mainstream, and from opening up a lot of opportunities for people to build, it's made a ton of money. About 1 in 3 apps in the Quest Store are making millions in revenues, 10 million titles have made more than $10 million in gross revenue up from games in February in 2022, and the number of apps making over $5 million has doubled since the previous year.
+* 
+
+What I have learned with Unity:
+* I can use the Visual Studio application to edit C# scripts in Unity.
+* By adding C# scripts, I can add new commands to objects in my Unity program; such as shooting projectiles, making characters move, or making objects disappear when they touch a certain object.
+* By dragging an object in the hierarchy window over another object in said window, you turn the dropped object into a child object; meaning that it is grouped under the latter object, which is now the parent object.
+* I learned how to make moving platforms by clicking the record option in the Animation window and moving the platform to record where it's supposed to go.
+
+Issues I've encountered with Unity:
+* There is still a long loading time every now and then.
