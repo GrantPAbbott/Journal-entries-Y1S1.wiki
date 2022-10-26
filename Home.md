@@ -139,9 +139,10 @@ Issues I've encountered with Unity:
 * When I tried to make a C+ script for my character I couldn't edit the text because it said I needed permission to edit it, which I haven't haven't been able to do.
 
 ### Journal entry #9; 27/Oct/2022
-What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022):
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
 * "Quest 2" is the first virtual reality device to go mainstream, and from opening up a lot of opportunities for people to build, it's made a ton of money. About 1 in 3 apps in the Quest Store are making millions in revenues, 10 million titles have made more than $10 million in gross revenue up from games in February in 2022, and the number of apps making over $5 million has doubled since the previous year.
-* 
+* Starting in 2023, Meta and NBCUniversal (or NBCU) will co-create experiences in the Metaverse game "Horizon Worlds" that recreates experiences around "The Office", Dreamworks, Blumhouse, and many more.
+* Currently only VR users can access the Metaverse economy, but later on it will be available to more people. Things in the virtual world can be captured and shared with other people; just like in the physical world. Meta has deep ecosystems for creators to connect with audiences and share their work, and virtual worlds will become another place where great content can be made.
 
 What I have learned with Unity:
 * I can use the Visual Studio application to edit C# scripts in Unity.
