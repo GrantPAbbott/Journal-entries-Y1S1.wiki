@@ -152,3 +152,13 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * There is still a long loading time every now and then.
+
+### Journal entry #10; 3/Nov/2022
+What I have learned from watching recent development in game & simulation development (Topic - )
+* 
+
+What I have learned with Unity:
+*
+
+Issues I've encountered with Unity:
+*
