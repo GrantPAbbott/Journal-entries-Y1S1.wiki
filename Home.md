@@ -161,7 +161,7 @@ What I have learned from watching recent development in game & simulation develo
 * Meta has released a Metaverse program called "Your Personal Office" which is a virtual experience for you to create your own work places and work with people more efficiently than in Zoom.
 
 What I have learned with Unity:
-* 
+* When altering the canvas of a UI, you can change the render mode to Screen Space Overlay, where it displays over everything no matter which camera you're using; Screen Space Camera, which is best for when you have multiple cameras in your scene; and World Space, where you can place it in the scene over the character's head or something, as this mode isn't based on the screen's position but instead the position within the scene itself.
 
 Issues I've encountered with Unity:
-* 
+* Random loading times for dragging things, etc.
