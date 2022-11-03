@@ -154,11 +154,14 @@ Issues I've encountered with Unity:
 * There is still a long loading time every now and then.
 
 ### Journal entry #10; 3/Nov/2022
-What I have learned from watching recent development in game & simulation development (Topic - )
-* 
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
+* Several developers have designed high-quality games for Meta's Quest platform; some of which have made at over a million dollars in a matter of days after release.
+* Developers have succeeded in combining physical workouts with the virtual immersion of a headset to make new and highly acclaimed VR experiences; such as Les Mills Bodycombat, FitXR, and Supernatural.
+* To assist people with jobs, Meta has used VR and the Metaverse to create the program "Horizon Workrooms" as a way for people to feel more present in job meetings than just on computer monitors. You can be side by side in the virtual world and see other people's gestures and movements better.
+* Meta has released a Metaverse program called "Your Personal Office" which is a virtual experience for you to create your own work places and work with people more efficiently than in Zoom.
 
 What I have learned with Unity:
-*
+* 
 
 Issues I've encountered with Unity:
-*
+* 
