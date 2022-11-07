@@ -5,12 +5,12 @@ Name: Grant Abbott
 What I have learned from watching recent development in game & simulation development (Topic - The Metaverse):
 
 * The Metaverse is the next platform and medium after text, photos, and video; it is an embodied internet where you are in the experience instead of just looking at it, and you're able to do almost whatever you can imagine with it. It can be used to work, play, shop, create, meet with friends and family, and brand new things that we wouldn't expect from modern phones or computers.
-* When doing things like sending a video or playing games with other people in the metaverse, you'll feel like you're actually in the experience yourself instead of just observing it on a screen.
-* There are all sorts of settings you can choose when meeting with others in the metaverse like a space station or a forest.
-* You can choose a moving 3D avatar to represent yourself in the metaverse.
+* When doing things like sending a video or playing games with other people in the Metaverse, you'll feel like you're actually in the experience yourself instead of just observing it on a screen.
+* There are all sorts of settings you can choose when meeting with others in the Metaverse like a space station or a forest.
+* You can choose a moving 3D avatar to represent yourself in the Metaverse.
 * You can set up a virtual version of your home space that you can design to look the way you want it to be; you can invite people over to experience it as well, and you can set up your own work space, too. You also have the power to teleport in and out of all kinds of spaces and worlds that people have created. It's a more advanced version of clicking on links on the internet.
 * You'll not only be able to teleport to any place but any time as well. For example, you can travel to Ancient Rome, where you can get a greater sense of how it's like to be in the respective time period.
-* Your devices won't be the focal point of your attention anymore and instead of them getting in the way, they'll help you feel more present in your new experiences with people in the metaverse.
+* Your devices won't be the focal point of your attention anymore and instead of them getting in the way, they'll help you feel more present in your new experiences with people in the Metaverse.
 
 What I have learned with Unity:
 
@@ -77,7 +77,7 @@ What I have learned from watching recent development in game & simulation develo
 * RacerX proves that games in the future can and will be simulations that won't use pre-made worlds.
 * NVIDIA has created their 3rd generation RTX card called Ada Lovelace that contains 90 Teraflops; over 2x the previous generation. It also includes a new technology called Shader Execution Reordering, which reschedules work without interrupting anything, giving a 2-3x speed-up for ray tracing. Along with other revolutionary features, Ada is making way for future games to be fully simulated worlds, similar to RacerX.
 * The NVIDIA Ada Lovelace GPU, the GeForce RTX 4090 beats the world's reigning GPU champion, 3090Ti; 4090 is 2x faster on Microsoft Flight Simulator, 3x faster on Portal RTX, and 4x faster on RacerX.
-* Omniverse is a platform for building and operating metaverse applications, and is useful wherever digital and physical worlds meet. It is a real-time, large-scale 3D database, a shared 3D world, and a computing platform. Applications that you write on Omniverse are like portals into the Omniverse virtual world.
+* Omniverse is a platform for building and operating Metaverse applications, and is useful wherever digital and physical worlds meet. It is a real-time, large-scale 3D database, a shared 3D world, and a computing platform. Applications that you write on Omniverse are like portals into the Omniverse virtual world.
 
 What I have learned with Unity:
 * You can download some texture packs from the Unity Asset Store for free and bring objects, backgrounds, and more from them into a Unity program.
@@ -165,3 +165,15 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * Random loading times for dragging things, etc.
+
+### Journal entry #11; 10/Nov/2022
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
+* Meta Quest Pro is an all-new VR headset and the first in Meta's new line of advanced headsets. It takes what people love about Quest 2 and adds a bunch of new technologies to help you do more in the Metaverse, and it delivers more expression and a deeper feeling of connection than any other current technology.
+* Quest Pro is Meta's sleekest form factor yet; with a super thin set of lenses at the front, and Meta's first ever curved cell battery at the back to give it a perfect balance. It's designed to ensure a seamless transition from the physical world into the virtual world, so its design with its open periphery lets you see the physical room you're in. You can quickly write down a note, grab something on your desk, or just be aware of whatever's happening around you; but you can also use Quest Pro's magnetic light blockers for a more immersive experience whenever you like.
+* The LCD displays of Quest Pro have 37% more pixels per inch than Quest 2. And thanks to Meta's new local dimming technology, it has 75% more contrast, with richer and more vibrant colors that make VR even more engaging.
+
+What I have learned with Unity:
+* 
+
+Issues I've encountered with Unity:
+* 
