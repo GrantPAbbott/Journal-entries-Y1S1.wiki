@@ -171,7 +171,8 @@ What I have learned from watching recent development in game & simulation develo
 * Meta Quest Pro is an all-new VR headset and the first in Meta's new line of advanced headsets. It takes what people love about Quest 2 and adds a bunch of new technologies to help you do more in the Metaverse, and it delivers more expression and a deeper feeling of connection than any other current technology.
 * Quest Pro is Meta's sleekest form factor yet; with a super thin set of lenses at the front, and Meta's first ever curved cell battery at the back to give it a perfect balance. It's designed to ensure a seamless transition from the physical world into the virtual world, so its design with its open periphery lets you see the physical room you're in. You can quickly write down a note, grab something on your desk, or just be aware of whatever's happening around you; but you can also use Quest Pro's magnetic light blockers for a more immersive experience whenever you like.
 * The LCD displays of Quest Pro have 37% more pixels per inch than Quest 2. And thanks to Meta's new local dimming technology, it has 75% more contrast, with richer and more vibrant colors that make VR even more engaging.
-
+* The Quest Pro controllers are re-engineered to track themselves and work more like extensions of your hands. The new sensors track their positioning in 3D space all on their own without using the headset, so you can get a full 360 degree range of motion. The controllers also include Meta's new TruTouch Haptics, which give a wider and more precise range of feedback effects. You can even add a stylus tip on the controllers, turning them into tools for writing or sketching. You can try this on the whiteboard in your workrooms or just flip them around and write directly against your own physical desk.
+ 
 What I have learned with Unity:
 * 
 
