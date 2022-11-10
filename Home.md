@@ -174,7 +174,9 @@ What I have learned from watching recent development in game & simulation develo
 * The Quest Pro controllers are re-engineered to track themselves and work more like extensions of your hands. The new sensors track their positioning in 3D space all on their own without using the headset, so you can get a full 360 degree range of motion. The controllers also include Meta's new TruTouch Haptics, which give a wider and more precise range of feedback effects. You can even add a stylus tip on the controllers, turning them into tools for writing or sketching. You can try this on the whiteboard in your workrooms or just flip them around and write directly against your own physical desk.
  
 What I have learned with Unity:
-* 
+* I can add checkpoints for my player to restart at when they die.
 
 Issues I've encountered with Unity:
-* Took a lot longer to open than usual on a recent occasion
+* Took a lot longer to open than usual on a recent occasion.
+* Compilation errors can frequently happen.
+* Unity crashes every now and then.
