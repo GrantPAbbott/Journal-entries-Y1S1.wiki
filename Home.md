@@ -180,3 +180,13 @@ Issues I've encountered with Unity:
 * Took a lot longer to open than usual on a recent occasion.
 * Compilation errors can frequently happen.
 * Unity crashes every now and then.
+
+### Journal entry #12; 17/Nov/2022
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
+*
+
+What I have learned with Unity:
+* 
+
+Issues I've encountered with Unity:
+* 
