@@ -186,6 +186,7 @@ What I have learned from watching recent development in game & simulation develo
 *
 
 What I have learned with Unity:
+* If you drag the Game window right next to the Scene window, you can easily see what the game will look like before you even hit play.
 * 
 
 Issues I've encountered with Unity:
