@@ -197,6 +197,7 @@ Issues I've encountered with Unity:
 * The sprites of the health bar border and the health bar fill won't scale accordingly with each other, even after I follow the instructions of a health bar tutorial on YouTube.
 
 ### Journal entry #13; 24/Nov/2022
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
 * 
 
 What I have learned with Unity:
