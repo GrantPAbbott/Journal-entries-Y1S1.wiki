@@ -183,7 +183,9 @@ Issues I've encountered with Unity:
 
 ### Journal entry #12; 17/Nov/2022
 What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
-*
+* Mixed reality is a major step forward for Meta as well as VR. Meta has built mixed reality into their software development kits for Quest 2 to make it easy for developers to start experimenting. Quest Pro, however, is designed from the ground up with these experiences in mind. With this headset, you can see the people around you, and with scene understanding and anchoring, objects in your room can become part of the virtual experience.
+* Another major part about Quest Pro is how much more expressive you can be. Avatars reflect the users' expressions and reactions a lot more clearly, and it makes you shared social experiences much stronger. It's powered by Meta's Movement SDK, which enables avatars to mimic expressions in real time using Quest Pro's inward-facing cameras. Facial expressions and body language will be total game-changers for remote meetings and virtual performances in the metaverse.
+* Meta's new software Magic Room allows people meet in mixed reality and share the same space. You can use a whiteboard, bring in 3D objects, and everyone is present and has the same tools, whether they're in full-VR or in mixed reality.
 
 What I have learned with Unity:
 * If you drag the Game window right next to the Scene window, you can easily see what the game will look like before you even hit play.
@@ -192,3 +194,4 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * Random long loading times
+* The sprites of the health bar border and the health bar fill won't scale accordingly with each other, even after I follow the instructions of a health bar tutorial on YouTube.
