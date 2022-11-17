@@ -195,3 +195,12 @@ What I have learned with Unity:
 Issues I've encountered with Unity:
 * Random long loading times
 * The sprites of the health bar border and the health bar fill won't scale accordingly with each other, even after I follow the instructions of a health bar tutorial on YouTube.
+
+### Journal entry #13; 24/Nov/2022
+* 
+
+What I have learned with Unity:
+* 
+
+Issues I've encountered with Unity:
+* 
