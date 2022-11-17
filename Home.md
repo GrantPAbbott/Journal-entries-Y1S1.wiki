@@ -187,7 +187,8 @@ What I have learned from watching recent development in game & simulation develo
 
 What I have learned with Unity:
 * If you drag the Game window right next to the Scene window, you can easily see what the game will look like before you even hit play.
-* 
+* In C# coding, if you make a void function public, it can be accessed from other scripts.
+* A health bar can be implemented by inserting UI shapes, applying a slider component to one of the shapes, and making the right code.
 
 Issues I've encountered with Unity:
-* 
+* Random long loading times
