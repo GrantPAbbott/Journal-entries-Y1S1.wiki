@@ -183,7 +183,7 @@ Issues I've encountered with Unity:
 
 ### Journal entry #12; 17/Nov/2022
 What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
-* Mixed reality is a major step forward for Meta as well as VR. Meta has built mixed reality into their software development kits for Quest 2 to make it easy for developers to start experimenting. Quest Pro, however, is designed from the ground up with these experiences in mind. With this headset, you can see the people around you, and with scene understanding and anchoring, objects in your room can become part of the virtual experience.
+* Mixed reality is a major step forward for Meta as well as VR. Meta has built mixed reality into their software development kits (or SDKs) for Quest 2 to make it easy for developers to start experimenting. Quest Pro, however, is designed from the ground up with these experiences in mind. With this headset, you can see the people around you, and with scene understanding and anchoring, objects in your room can become part of the virtual experience.
 * Another major part about Quest Pro is how much more expressive you can be. Avatars reflect the users' expressions and reactions a lot more clearly, and it makes you shared social experiences much stronger. It's powered by Meta's Movement SDK, which enables avatars to mimic expressions in real time using Quest Pro's inward-facing cameras. Facial expressions and body language will be total game-changers for remote meetings and virtual performances in the metaverse.
 * Meta's new software Magic Room allows people meet in mixed reality and share the same space. You can use a whiteboard, bring in 3D objects, and everyone is present and has the same tools, whether they're in full-VR or in mixed reality.
 
@@ -196,9 +196,12 @@ Issues I've encountered with Unity:
 * Random long loading times
 * The sprites of the health bar border and the health bar fill won't scale accordingly with each other, even after I follow the instructions of a health bar tutorial on YouTube.
 
-### Journal entry #13; 24/Nov/2022
+### Journal entry #13; 1/Dec/2022
 What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8):
-* 
+* Meta has made it possible for you to use your avatars across all of their apps and in VR. Meta is working on bringing them more to life through animation and to more places, including video chat. Starting with Messenger and WhatsApp, you can choose to show up as an avatar. This is expected to launch in 2023. Meta has also partnered with Zoom so will be able to show up as your avatar during Zoom calls.
+* Meta is extending the Meta Avatars SDK to IOS and Android on Unity, and it will soon support Unreal Engine and VR as well. These expansions will make it a lot easier for more developers to start building Meta avatars into your apps. 
+* The Avatars Store is launching in VR in 2022, so you'll be able to shop for virtual clothing in VR. Meta is joining with a bunch of partners across sports, entertainment, and more to let you use and see many more of your favorite brands when using avatars.
+* As Meta has gotten better at tracking and predicting your arm position, they can add your whole arms to the avatar stack in addition to your hands. Now they are able to do the same with legs. With said progress made, Meta has been able to launch their first full-body avatars.
 
 What I have learned with Unity:
 * 
