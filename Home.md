@@ -204,7 +204,8 @@ What I have learned from watching recent development in game & simulation develo
 * As Meta has gotten better at tracking and predicting your arm position, they can add your whole arms to the avatar stack in addition to your hands. Now they are able to do the same with legs. With said progress made, Meta has been able to launch their first full-body avatars.
 
 What I have learned with Unity:
-* 
+* You can create teleporters in Unity to transport your player character from one place to another.
 
 Issues I've encountered with Unity:
+* Lagging issues every now and then as usual
 * 
