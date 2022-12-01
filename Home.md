@@ -209,4 +209,4 @@ What I have learned with Unity:
 
 Issues I've encountered with Unity:
 * Lagging issues every now and then as usual.
-* An enemy in my game called the "Cat-apult" has stopped working correctly because of trouble with fixing/improving its code.
+* An enemy in my game called the "Cat-apult" hasn't been working correctly because of trouble with fixing/improving its code.
