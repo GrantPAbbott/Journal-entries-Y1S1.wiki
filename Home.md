@@ -212,11 +212,14 @@ Issues I've encountered with Unity:
 * An enemy in my game called the "Cat-apult" hasn't been working correctly because of trouble with fixing/improving its code.
 
 ### Journal entry #14; 8/Dec/2022
-What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022):
-* 
+What I have learned from watching recent development in game & simulation development (Topic - Meta Connect Keynote 2022 https://www.youtube.com/watch?v=hvfV-iGwYX8&t=1792s):
+* Meta now has a working demo that lets you control an AR or VR device with motor neuron signals. You can check your messages by barely flicking your thumb, and with another quick movement, you can answer those messages, all while on the move. You can also take photos with it.
+* Thanks to Meta's AR glasses, AI will be able to understand the context of your movements and will use that to help you proactively. Combining that with EMG (Electromyography Technology) that uses the neuro-muscular signals through your wrists directly as inputs, you have an intuitive and almost frictionless interface. It will be the first true human-centered interface; one that you don't have to learn a rigid control scheme to use properly. The machine will learn and adapt to you as you use it.
 
 What I have learned with Unity:
-* 
+* I can make enemies start shooting when you get close enough to it instead of making them always shooting.
+* I can make the enemies switch directions to face the player when the player passes them.
 
 Issues I've encountered with Unity:
-* 
+* Occasional lag (which is the last you will hear of this kind of stuff from me)
+* For some reason the icy variants of my enemies don't have hitboxes even though they have the same scripts and components as the original crystal versions.
